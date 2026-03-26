@@ -151,6 +151,21 @@ em { font-style: italic; color: var(--gold); }
   margin-top: .25rem;
 }
 
+.section__phone {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--gold);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: .04em;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold-light, #d4bc8a);
+  padding-bottom: 2px;
+  transition: color .2s, border-color .2s;
+}
+.section__phone:hover { color: var(--ink); border-color: var(--ink); }
+
 /* ─── ANIMACIÓN SCROLL ────────────────────────────── */
 [data-animate] {
   opacity: 0;
@@ -209,15 +224,15 @@ em { font-style: italic; color: var(--gold); }
 }
 
 /* Emblema SVG */
-.logo-mark {
-  width: 28px;
-  height: 32px;
+.logo-img {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
   flex-shrink: 0;
-  color: var(--gold-lt);
-  transition: color var(--t);
+  display: block;
+  filter: brightness(1.1);
 }
-
-#header.up .logo-mark { color: var(--gold); }
+#header.up .logo-img { filter: none; }
 
 /* Texto del logo */
 .logo-text {
@@ -335,7 +350,10 @@ em { font-style: italic; color: var(--gold); }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, rgba(10,8,5,.55) 0%, rgba(10,8,5,.2) 50%, rgba(10,8,5,.65) 100%);
+    linear-gradient(to bottom,
+      rgba(8,6,3,.70) 0%,
+      rgba(8,6,3,.35) 45%,
+      rgba(8,6,3,.72) 100%);
 }
 
 .hero__body {
@@ -359,7 +377,7 @@ em { font-style: italic; color: var(--gold); }
   font-weight: 300;
   line-height: 1.05;
   margin-bottom: 1.25rem;
-  text-shadow: 0 2px 24px rgba(0,0,0,.28);
+  text-shadow: 0 2px 32px rgba(0,0,0,.6), 0 0 80px rgba(0,0,0,.35);
 }
 
 .hero__title em { color: var(--gold-lt); }
