@@ -1,0 +1,23 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.suo
+*.user
+
+# Entorno local
+*.env
+*.env.local
+
+# Archivos de memoria y notas internas
+memory/
+MEMORY.md
+writing-claude-md-files.SKILL.md
+brand.asset
+
+# Archivos temporales
+*.tmp
+*.log
